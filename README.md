@@ -1,2 +1,2 @@
 # InterdependentPrivacyLLM_UserStudy
-This repository contains the supplement materials for manuscript: Understanding Interdependent Privacy in LLM Use.
+This repository contains the supplementary materials (codebooks used) for the manuscript: Understanding Interdependent Privacy in LLM Use.
